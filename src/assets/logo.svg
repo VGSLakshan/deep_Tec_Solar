@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40" role="img"
+    aria-label="Deep Tec Solar logo">
+    <rect width="120" height="40" rx="6" fill="#0ea5a4" />
+    <g fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="12">
+        <text x="12" y="24">Deep Tec</text>
+        <text x="72" y="24">Solar</text>
+    </g>
+</svg>
