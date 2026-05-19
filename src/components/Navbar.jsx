@@ -26,7 +26,9 @@ export default function Navbar() {
         <div className="actions">
           {isAdmin ? (
             <>
-              <Link to="/admin" className="admin-link">Dashboard</Link>
+              <Link to="/admin" className="admin-link">
+                Dashboard
+              </Link>
               <button className="logout-btn" onClick={handleLogout}>
                 Logout
               </button>

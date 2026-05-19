@@ -1,26 +1,26 @@
-import React, { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
-import { useAuth } from '../context/AuthContext'
+import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
 
 export default function Login() {
-  const [email, setEmail] = useState('')
-  const [password, setPassword] = useState('')
-  const [error, setError] = useState('')
-  const { login } = useAuth()
-  const navigate = useNavigate()
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+  const { login } = useAuth();
+  const navigate = useNavigate();
 
   const handleLogin = (e) => {
-    e.preventDefault()
-    setError('')
+    e.preventDefault();
+    setError("");
 
     // Simple admin check - in a real app, this would call a backend API
-    if (email === 'admin@deeptec.com' && password === 'admin123') {
-      login(email)
-      navigate('/admin')
+    if (email === "admin@deeptec.com" && password === "admin123") {
+      login(email);
+      navigate("/admin");
     } else {
-      setError('Invalid credentials. Try admin@deeptec.com / admin123')
+      setError("Invalid credentials. Try admin@deeptec.com / admin123");
     }
-  }
+  };
 
   return (
     <div className="login-container">
@@ -50,10 +50,12 @@ export default function Login() {
             />
           </div>
           {error && <p className="error">{error}</p>}
-          <button type="submit" className="submit-btn">Login as Admin</button>
+          <button type="submit" className="submit-btn">
+            Login as Admin
+          </button>
         </form>
         <p className="hint">Demo: admin@deeptec.com / admin123</p>
       </div>
     </div>
-  )
+  );
 }
